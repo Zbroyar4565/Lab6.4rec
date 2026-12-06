@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Lab6.4recTest.obj",
+            "outputs": [
+                "x64\\Debug\\Lab6.4recTest.cpp.obj.dt.module.json",
+                "x64\\Debug\\Lab6.4recTest.cpp.obj.dt.d.json",
+                "x64\\Debug\\Lab6.4recTest.pch"
+            ],
+            "requires": []
+        }
+    ]
+}
